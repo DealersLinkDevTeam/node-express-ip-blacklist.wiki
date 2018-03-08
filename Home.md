@@ -12,7 +12,7 @@ By default, any blacklisted ip will be sent an empty 403 response with HTTP Head
 <a name="installation"></a>
 
 ```shell
-npm install @dealerslink/express-ip-blacklist
+npm install @dealerslink/node-express-ip-blacklist
 ```
 
 # [Usage](#usage)
